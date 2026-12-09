@@ -60,3 +60,21 @@ python rag_llm_documents.py
 - **RAGAs evaluation** — automated faithfulness, relevance, and completeness metrics
 - **Databricks Vector Search** — replace ChromaDB with Databricks-native vector store
 - **Auto-ingestion pipeline** — S3 watcher that re-chunks and re-indexes new PDFs automatically
+
+## Exemplos de Uso
+
+### Instalação
+```bash
+uv venv && uv pip install -r requirements.txt
+```
+
+### Executar
+```bash
+# veja o README ou os arquivos principais do projeto
+```
+
+### Benchmark
+<!-- TODO: adicionar métricas de desempenho -->
+
+### Caso Real
+<!-- TODO: adicionar caso real de aplicação -->
